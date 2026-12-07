@@ -1,5 +1,6 @@
 import 'package:material_ui/material_ui.dart';
 import 'package:ui_test/ui/screen/sing_in_screen/sing_in_screen.dart';
+import 'package:ui_test/ui/widget_test/textSpan_widget_screen.dart';
 import 'package:ui_test/ui/widget_test/text_widget_screen.dart';
 
 void main() {
@@ -13,6 +14,7 @@ class MyApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
+      debugShowCheckedModeBanner: false,
       title: 'Flutter Demo',
       theme: ThemeData(
         // This is the theme of your application.
@@ -32,7 +34,7 @@ class MyApp extends StatelessWidget {
         // tested with just a hot reload.
         colorScheme: .fromSeed(seedColor: Colors.deepPurple),
       ),
-      home:  TextWidgetScreen()
+      home:  TextspanWidgetScreen()
     );
   }
 }
