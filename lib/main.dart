@@ -1,6 +1,7 @@
 import 'package:material_ui/material_ui.dart';
 import 'package:ui_test/ui/widget_test/clome_row_widget_screen.dart';
 import 'package:ui_test/ui/widget_test/continer_widget_screen.dart';
+import 'package:ui_test/ui/widget_test/expand_fixable_widget_screen.dart';
 
 void main() {
   runApp(const MyApp());
@@ -33,7 +34,7 @@ class MyApp extends StatelessWidget {
         // tested with just a hot reload.
         colorScheme: .fromSeed(seedColor: Colors.deepPurple),
       ),
-      home:  ClomeRowWidgetScreen()
+      home:  ExpandFixableWidgetScreen()
     );
   }
 }
