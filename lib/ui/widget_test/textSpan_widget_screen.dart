@@ -15,24 +15,41 @@ class _TextspanWidgetScreenState extends State<TextspanWidgetScreen> {
       body: Center(
         child: Text.rich(
           TextSpan(
+            text: 'Hello How Are you ',
             children: [
               TextSpan(
-                text: 'HI',
-                style: TextStyle(fontStyle: FontStyle.italic,fontSize: 24,color: Colors.blue)
+                text: 'Friends?',
+                style: TextStyle(
+                  color: Colors.blue,
+                  fontWeight: FontWeight.bold,
+                ),
               ),
-              TextSpan(
-                text: 'Ferdaus',
-                style: TextStyle(fontSize: 22),
-                recognizer: TapGestureRecognizer()..onTap = () {
-                    print('HI Clicked');
-                  },
-
-              ),
-
-            ]
+            ],
           ),
         ),
       ),
+
+      // body: Center(
+      //   child: Text.rich(
+      //     TextSpan(
+      //       children: [
+      //         TextSpan(
+      //           text: 'HI',
+      //           style: TextStyle(fontStyle: FontStyle.italic,fontSize: 24,color: Colors.blue)
+      //         ),
+      //         TextSpan(
+      //           text: 'Ferdaus',
+      //           style: TextStyle(fontSize: 22),
+      //           recognizer: TapGestureRecognizer()..onTap = () {
+      //               print('HI Clicked');
+      //             },
+      //
+      //         ),
+      //
+      //       ]
+      //     ),
+      //   ),
+      // ),
     );
   }
 }

@@ -1,7 +1,5 @@
 import 'package:material_ui/material_ui.dart';
-import 'package:ui_test/ui/screen/sing_in_screen/sing_in_screen.dart';
-import 'package:ui_test/ui/widget_test/textSpan_widget_screen.dart';
-import 'package:ui_test/ui/widget_test/text_widget_screen.dart';
+import 'package:ui_test/ui/widget_test/continer_widget_screen.dart';
 
 void main() {
   runApp(const MyApp());
@@ -34,7 +32,7 @@ class MyApp extends StatelessWidget {
         // tested with just a hot reload.
         colorScheme: .fromSeed(seedColor: Colors.deepPurple),
       ),
-      home:  TextspanWidgetScreen()
+      home:  ContinerWidgetScreen()
     );
   }
 }
