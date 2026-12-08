@@ -1,4 +1,5 @@
 import 'package:material_ui/material_ui.dart';
+import 'package:ui_test/ui/widget_test/clome_row_widget_screen.dart';
 import 'package:ui_test/ui/widget_test/continer_widget_screen.dart';
 
 void main() {
@@ -32,7 +33,7 @@ class MyApp extends StatelessWidget {
         // tested with just a hot reload.
         colorScheme: .fromSeed(seedColor: Colors.deepPurple),
       ),
-      home:  ContinerWidgetScreen()
+      home:  ClomeRowWidgetScreen()
     );
   }
 }
